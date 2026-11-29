@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fitrahthoriq-sys.github.io/lab-ergonomi-umsura/sitemap.xml
